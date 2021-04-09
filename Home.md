@@ -1,7 +1,8 @@
 # Welcome to the fpcost wiki!
 
-Author: Samuel D. Pollard
-Notes:
+Authors: Samuel D. Pollard and Hammad Ather
+
+## Notes:
 Let x be a vector.
   - f(y) = 1.0/sqrt(y)
   - norm2(x) = x . x =  x_1 * x_1 + x_2 * x_2 + ... + x_n * x_n;
