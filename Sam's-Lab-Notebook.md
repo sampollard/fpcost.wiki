@@ -1,6 +1,8 @@
 # Sam's Lab Notebook
 
 ## 4/9 Todos
-- Add code to repo
+- DONE Add code to repo
 ## 4/11 Todos
 - Fix norm2 to be more easily timed.
+- Get timing for `reinterpret_cast` vs `bit_cast`
+- Add a new makefile for different compiler flags.
