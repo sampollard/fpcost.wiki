@@ -1,11 +1,59 @@
 # Hammad's Lab Notebook
 
 ## April 9th Todos
-- Get a workflow so you can ssh into apollo.cs.uoregon.edu easily and run code on it - Done
-- Look into how to measure timing for C++
+- Get a workflow so you can ssh into apollo.cs.uoregon.edu easily and run code on it - DONE
+- Look into how to measure timing for C++ - DONE
 - Look at Intel Intrinsics Guide [here](https://software.intel.com/sites/landingpage/IntrinsicsGuide) and categorize the operations which do 1/sqrt(x) - they are called rsqrt. Write the list of them all here:
 
 ```
-rsqrt stuff
+__m128 _mm_rsqrt_ps (__m128 a)
+__m256 _mm256_rsqrt_ps (__m256 a)
+__m128 _mm_rsqrt_ss (__m128 a)
+__m128d _mm_mask_rsqrt14_pd (__m128d src, __mmask8 k, __m128d a)
+__m128d _mm_maskz_rsqrt14_pd (__mmask8 k, __m128d a)
+__m256d _mm256_mask_rsqrt14_pd (__m256d src, __mmask8 k, __m256d a)
+__m256d _mm256_maskz_rsqrt14_pd (__mmask8 k, __m256d a)
+__m512d _mm512_mask_rsqrt14_pd (__m512d src, __mmask8 k, __m512d a)
+__m512d _mm512_maskz_rsqrt14_pd (__mmask8 k, __m512d a)
+__m512d _mm512_rsqrt14_pd (__m512d a)
+__m128 _mm_mask_rsqrt14_ps (__m128 src, __mmask8 k, __m128 a)
+__m128 _mm_maskz_rsqrt14_ps (__mmask8 k, __m128 a)
+__m256 _mm256_mask_rsqrt14_ps (__m256 src, __mmask8 k, __m256 a)
+__m256 _mm256_maskz_rsqrt14_ps (__mmask8 k, __m256 a)
+__m512 _mm512_mask_rsqrt14_ps (__m512 src, __mmask16 k, __m512 a)
+__m512 _mm512_maskz_rsqrt14_ps (__mmask16 k, __m512 a)
+__m512 _mm512_rsqrt14_ps (__m512 a)
+__m128d _mm_mask_rsqrt14_sd (__m128d src, __mmask8 k, __m128d a, __m128d b)
+__m128d _mm_maskz_rsqrt14_sd (__mmask8 k, __m128d a, __m128d b)
+__m128d _mm_rsqrt14_sd (__m128d a, __m128d b)
+__m128 _mm_mask_rsqrt14_ss (__m128 src, __mmask8 k, __m128 a, __m128 b)
+__m128 _mm_maskz_rsqrt14_ss (__mmask8 k, __m128 a, __m128 b)
+__m128 _mm_rsqrt14_ss (__m128 a, __m128 b)
+__m512 _mm512_mask_rsqrt23_ps (__m512 src, __mmask16 k, __m512 a)
+__m512 _mm512_rsqrt23_ps (__m512 a)
+__m512d _mm512_mask_rsqrt28_pd (__m512d src, __mmask8 k, __m512d a)
+__m512d _mm512_maskz_rsqrt28_pd (__mmask8 k, __m512d a)
+__m512d _mm512_rsqrt28_pd (__m512d a)
+__m512 _mm512_mask_rsqrt28_ps (__m512 src, __mmask16 k, __m512 a)
+__m512 _mm512_maskz_rsqrt28_ps (__mmask16 k, __m512 a)
+__m512 _mm512_rsqrt28_ps (__m512 a)
+__m512d _mm512_mask_rsqrt28_round_pd (__m512d src, __mmask8 k, __m512d a, int sae)
+__m512d _mm512_maskz_rsqrt28_round_pd (__mmask8 k, __m512d a, int sae)
+__m512d _mm512_rsqrt28_round_pd (__m512d a, int sae)
+__m512 _mm512_mask_rsqrt28_round_ps (__m512 src, __mmask16 k, __m512 a, int sae)
+__m512 _mm512_maskz_rsqrt28_round_ps (__mmask16 k, __m512 a, int sae)
+__m512 _mm512_rsqrt28_round_ps (__m512 a, int sae)
+__m128d _mm_mask_rsqrt28_round_sd (__m128d src, __mmask8 k, __m128d a, __m128d b, int sae)
+__m128d _mm_maskz_rsqrt28_round_sd (__mmask8 k, __m128d a, __m128d b, int sae)
+__m128d _mm_rsqrt28_round_sd (__m128d a, __m128d b, int sae)
+__m128 _mm_mask_rsqrt28_round_ss (__m128 src, __mmask8 k, __m128 a, __m128 b, int sae)
+__m128 _mm_maskz_rsqrt28_round_ss (__mmask8 k, __m128 a, __m128 b, int sae)
+__m128 _mm_rsqrt28_round_ss (__m128 a, __m128 b, int sae)
+__m128d _mm_mask_rsqrt28_sd (__m128d src, __mmask8 k, __m128d a, __m128d b)
+__m128d _mm_maskz_rsqrt28_sd (__mmask8 k, __m128d a, __m128d b)
+__m128d _mm_rsqrt28_sd (__m128d a, __m128d b)
+__m128 _mm_mask_rsqrt28_ss (__m128 src, __mmask8 k, __m128 a, __m128 b)
+__m128 _mm_maskz_rsqrt28_ss (__mmask8 k, __m128 a, __m128 b)
+__m128 _mm_rsqrt28_ss (__m128 a, __m128 b)
 
 ```
