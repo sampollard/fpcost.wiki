@@ -69,3 +69,4 @@ Long-term goal (by end of summer '21)
    2. Run timing for large-ish vector size (~2 seconds per vector normalization)
    3. Run 10 trials and print out each in a TSV
    4. Header will look like `Type\tOperation\tLength\tTime(s)`
+   5. Run with the following: `make normalize`
