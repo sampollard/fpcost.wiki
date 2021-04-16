@@ -61,7 +61,7 @@ Long-term goal (by end of summer '21)
 ## Part 2: Random Normalized Vector
 - Another class function called `std::vector<double> gen_vector(int length)`
 ## Part 3: Normalize a vector
-- Inside `rsqrt.cxx`, function called `void normalize(std::vector<double> x)`
+- Inside `rand.cxx`, function called `void normalize(std::vector<double> x)`
    1. Compute <x,x>
    2. Multiply each element by 1/sqrt(<x,x>)
 ## Part 4: Timing this
