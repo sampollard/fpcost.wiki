@@ -41,7 +41,7 @@ Long-term goal (by end of summer '21)
       2. Standard QR
       3. Modified QR ("numerically stable")
                                                                                  
-Next steps to do:
+## Longer Term Next steps to do:
 0. Measure performance
 1. Get an implementation as fast as possible.
    b. Try vectorization
@@ -49,3 +49,23 @@ Next steps to do:
    a. Then do, e.g., 100,000 iterations of this
 3. Add in BLAS _DOT
    a. http://www.netlib.org/lapack/lug/node145.html
+
+# 4/16 Next Steps
+## Part 1: RNG
+- Add files called `rand.hxx` and `rand.cxx`
+- Make a class called `Generator` which does two things:
+  1. Initialize a random number generator with a seed (as a class constructor).
+     Constructor will look like `Generator(int seed, double a, double b)`.
+  2. `gen` function which returns a random `double`.
+- Example code in random_norm2 may help, also the `<random>`.
+## Part 2: Random Normalized Vector
+- Another class function called `std::vector<double> gen_vector(int length)`
+## Part 3: Normalize a vector
+- Inside `rsqrt.cxx`, function called `void normalize(std::vector<double> x)`
+   1. Compute <x,x>
+   2. Multiply each element by 1/sqrt(<x,x>)
+## Part 4: Timing this
+   1. New file called `normalize.cxx` with a main
+   2. Run timing for large-ish vector size (~2 seconds per vector normalization)
+   3. Run 10 trials and print out each in a TSV
+   4. Header will look like `Type\tOperation\tLength\tTime(s)`
