@@ -70,3 +70,8 @@ Long-term goal (by end of summer '21)
    3. Run 10 trials and print out each in a TSV
    4. Header will look like `Type\tOperation\tLength\tTime(s)`
    5. Run with the following: `make normalize`
+
+## April 23rd
+1. Make a new function called `void normzlize_xmm(double *x, int length)`
+  which takes the pointer you already made as `myvector.data()`.
+2. Do the same thing, but vectorized. (Look at `xmmintrin.h`) to vectorize.
