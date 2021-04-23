@@ -72,6 +72,12 @@ Long-term goal (by end of summer '21)
    5. Run with the following: `make normalize`
 
 ## April 23rd
-1. Make a new function called `void normzlize_xmm(double *x, int length)`
+1. Make a new function called `void normalize_r(vector...)`
+   which is almost the same as `normalize` but
+   ```
+   double rsqrt = 1/sqrt(norm(x));
+   x[i] *= rsqrt;
+   ```
+2. Make a new function called `void normalize_xmm(double *x, int length)`
   which takes the pointer you already made as `myvector.data()`.
-2. Do the same thing, but vectorized. (Look at `xmmintrin.h`) to vectorize.
+3. Do the same thing, but vectorized. (Look at `xmmintrin.h`) to vectorize the `normalize_xmm` functin.
