@@ -80,4 +80,4 @@ Long-term goal (by end of summer '21)
    ```
 2. Make a new function called `void normalize_xmm(double *x, int length)`
   which takes the pointer you already made as `myvector.data()`.
-3. Do the same thing, but vectorized. (Look at `xmmintrin.h`) to vectorize the `normalize_xmm` functin.
+3. Do the same thing, but vectorized. (Look at `xmmintrin.h`) to vectorize the `normalize_xmm` function. There's an example in `rsqrt.cxx`
